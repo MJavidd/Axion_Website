@@ -1,0 +1,10 @@
+flask==3.0.3
+flask-cors==4.0.1
+openai==1.30.5
+faiss-cpu==1.8.0
+numpy==1.26.4
+sqlalchemy==2.0.30
+python-dotenv==1.0.1
+google-auth==2.29.0
+google-auth-oauthlib==1.2.0
+google-api-python-client==2.131.0

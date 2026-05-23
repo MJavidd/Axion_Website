@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AccessBank — AI Customer Support</title>
+  <meta name="description" content="AccessBank Azerbaijan AI customer support — instant answers and issue escalation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+
+  <div class="bg-gradient"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <header class="header" id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="url(#logoGrad)"/>
+            <path d="M7 18V10l7-4 7 4v8l-7 4-7-4z" fill="none" stroke="white" stroke-width="1.5"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="28" y2="28">
+                <stop offset="0%" stop-color="#3b82f6"/>
+                <stop offset="100%" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">AccessBank</span>
+          <span class="logo-sub">AI Support Portal</span>
+        </div>
+      </div>
+
+      <nav class="nav-tabs">
+        <button class="nav-tab active" id="tab-chat" onclick="switchTab('chat')">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Chat
+        </button>
+        <button class="nav-tab" id="tab-cases" onclick="switchTab('cases')">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Cases
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" onclick="toggleTheme()" title="Toggle light/dark mode" aria-label="Toggle theme">
+          <span class="theme-icon-dark">🌙</span>
+          <span class="theme-icon-light hidden">☀️</span>
+        </button>
+        <div class="header-status">
+          <span class="status-dot"></span>
+          <span class="status-text">Aria online</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-layout" id="app-layout">
+    <!-- Chat history sidebar (ChatGPT-style) -->
+    <aside class="chat-sidebar" id="chat-sidebar">
+      <button type="button" class="sidebar-new-btn" onclick="startNewChat()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+        New conversation
+      </button>
+      <p class="sidebar-label">Recent conversations</p>
+      <div class="chat-history-list" id="chat-history-list"></div>
+      <div class="sidebar-footer">
+        <span class="sidebar-hint">Each case opens in a new chat</span>
+      </div>
+    </aside>
+
+    <div class="app-content">
+      <main class="main">
+
+        <section class="tab-section active" id="section-chat">
+          <div class="chat-workspace">
+            <!-- Left panel: quick info -->
+            <div class="workspace-panel workspace-info">
+              <div class="panel-card">
+                <h2 class="panel-title">Support center</h2>
+                <p class="panel-desc">Ask about AccessBank services or report an issue. Aria routes urgent cases to the right department.</p>
+                <div class="panel-stats">
+                  <div class="panel-stat"><span>24/7</span><small>Support</small></div>
+                  <div class="panel-stat"><span>5</span><small>Teams</small></div>
+                  <div class="panel-stat"><span>39</span><small>Branches</small></div>
+                </div>
+              </div>
+              <div class="panel-card panel-quick">
+                <p class="quick-label">Quick start</p>
+                <div class="quick-buttons" id="quick-actions">
+                  <button class="quick-btn" onclick="sendQuick('What are the branch working hours?')">Working hours</button>
+                  <button class="quick-btn" onclick="sendQuick('Tell me about consumer loans')">Loans</button>
+                  <button class="quick-btn" onclick="sendQuick('My transfer failed but money was deducted')">Transfer issue</button>
+                  <button class="quick-btn" onclick="sendQuick('My card is blocked')">Card blocked</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Center: chat -->
+            <div class="workspace-panel workspace-chat">
+              <div class="chat-container" id="chat-container">
+                <div class="chat-toolbar">
+                  <span class="chat-toolbar-title" id="active-chat-title">New conversation</span>
+                  <span class="chat-toolbar-lang" id="active-chat-lang"></span>
+                </div>
+
+                <div class="dept-alert hidden" id="dept-alert">
+                  <div class="dept-alert-inner">
+                    <span class="dept-alert-icon" id="dept-alert-icon">🏦</span>
+                    <div class="dept-alert-text">
+                      <strong>Issue detected</strong>
+                      <span id="dept-alert-name">Routing to department...</span>
+                    </div>
+                    <div class="dept-alert-badge">Escalating</div>
+                  </div>
+                </div>
+
+                <div class="messages-area" id="messages-area"></div>
+
+                <div class="typing-indicator hidden" id="typing-indicator">
+                  <div class="typing-avatar">A</div>
+                  <div class="typing-dots">
+                    <div class="typing-dot"></div>
+                    <div class="typing-dot"></div>
+                    <div class="typing-dot"></div>
+                  </div>
+                  <span class="typing-text">Aria is thinking...</span>
+                </div>
+
+                <div class="case-created-banner hidden" id="case-created-banner">
+                  <div class="case-created-inner">
+                    <div class="case-created-icon">✅</div>
+                    <div class="case-created-info">
+                      <strong>Case created</strong>
+                      <span id="case-created-id">AB-2026-00001</span>
+                    </div>
+                    <button type="button" class="case-created-btn" onclick="viewCreatedCase()">View case</button>
+                  </div>
+                </div>
+
+                <div class="input-area">
+                  <div class="input-wrapper">
+                    <textarea
+                      id="message-input"
+                      class="message-input"
+                      placeholder="Message Aria…"
+                      rows="1"
+                      maxlength="1000"
+                      onkeydown="handleKeyDown(event)"
+                      oninput="autoResize(this)"
+                    ></textarea>
+                    <div class="input-actions">
+                      <span class="char-count" id="char-count">0/1000</span>
+                      <button type="button" class="send-btn" id="send-btn" onclick="sendMessage()">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                          <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="input-footer">
+                    <span class="security-note">🔒 PIN, CVV, OTP and passwords are never requested</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-section" id="section-cases">
+          <div class="cases-page">
+            <div class="cases-page-header">
+              <h1 class="cases-page-title">Case management</h1>
+              <p class="cases-page-sub">Track escalated issues and update status</p>
+            </div>
+
+            <div class="case-lookup-card glass-card">
+              <div class="case-lookup-header">
+                <div class="case-lookup-icon">🔍</div>
+                <div>
+                  <h2 class="case-lookup-title">Track your case</h2>
+                  <p class="case-lookup-sub">Enter your case ID to check status</p>
+                </div>
+              </div>
+              <div class="case-lookup-form">
+                <input type="text" id="case-id-input" class="case-id-input" placeholder="e.g. AB-2026-00001" onkeydown="if(event.key==='Enter') lookupCase()" />
+                <button type="button" class="lookup-btn" onclick="lookupCase()">Track case</button>
+              </div>
+
+              <div class="case-result hidden" id="case-result">
+                <div class="case-result-header">
+                  <div class="case-result-id" id="cr-id">AB-2026-00001</div>
+                  <div class="case-status-badge" id="cr-status-badge">Open</div>
+                </div>
+                <div class="case-result-grid">
+                  <div class="case-result-field"><span class="crf-label">Department</span><span class="crf-value" id="cr-dept">—</span></div>
+                  <div class="case-result-field"><span class="crf-label">Customer</span><span class="crf-value" id="cr-name">—</span></div>
+                  <div class="case-result-field"><span class="crf-label">Created</span><span class="crf-value" id="cr-created">—</span></div>
+                  <div class="case-result-field"><span class="crf-label">Email sent</span><span class="crf-value" id="cr-email">—</span></div>
+                </div>
+                <div class="case-issue-box">
+                  <span class="crf-label">Issue</span>
+                  <p class="case-issue-text" id="cr-issue">—</p>
+                </div>
+                <div class="status-timeline">
+                  <div class="timeline-item active" id="tl-open"><div class="tl-dot"></div><div class="tl-content"><strong>Open</strong><span>Case created</span></div></div>
+                  <div class="timeline-item" id="tl-pending"><div class="tl-dot"></div><div class="tl-content"><strong>Pending</strong><span>Under review</span></div></div>
+                  <div class="timeline-item" id="tl-resolved"><div class="tl-dot"></div><div class="tl-content"><strong>Resolved</strong><span>Issue addressed</span></div></div>
+                  <div class="timeline-item" id="tl-closed"><div class="tl-dot"></div><div class="tl-content"><strong>Closed</strong><span>Completed</span></div></div>
+                </div>
+                <div class="status-update-row">
+                  <span class="status-update-label">Update status:</span>
+                  <div class="status-update-btns">
+                    <button type="button" class="status-update-btn" onclick="updateStatus('Open')">Open</button>
+                    <button type="button" class="status-update-btn" onclick="updateStatus('Pending')">Pending</button>
+                    <button type="button" class="status-update-btn" onclick="updateStatus('Resolved')">Resolved</button>
+                    <button type="button" class="status-update-btn" onclick="updateStatus('Closed')">Closed</button>
+                  </div>
+                </div>
+              </div>
+              <div class="case-error hidden" id="case-error"><span>❌</span> <span id="case-error-msg">Case not found</span></div>
+            </div>
+
+            <div class="recent-cases glass-card">
+              <div class="recent-cases-header">
+                <h2 class="recent-cases-title">Recent cases</h2>
+                <button type="button" class="refresh-btn" onclick="loadRecentCases()">Refresh</button>
+              </div>
+              <div class="cases-list" id="cases-list">
+                <div class="cases-empty"><div class="cases-empty-icon">📋</div><p>No cases yet.</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+  <script src="/static/js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "hours_general",
+    "category": "Working Hours",
+    "title": "Branch Working Hours",
+    "content": "AccessBank branches are generally open Monday through Friday from 09:00 to 18:00. Some branches may have extended hours or operate on Saturdays. Hours can vary by branch and during public holidays. To confirm hours for a specific branch, call the AccessBank hotline at 151 or visit www.accessbank.az."
+  },
+  {
+    "id": "hours_hotline",
+    "category": "Working Hours",
+    "title": "Customer Hotline Hours",
+    "content": "The AccessBank customer service hotline 151 is available 24/7 for urgent inquiries and support. You can call 151 at any time for assistance with your accounts, cards, or banking services."
+  },
+  {
+    "id": "contact_general",
+    "category": "Contact Information",
+    "title": "How to Contact AccessBank",
+    "content": "AccessBank can be reached through multiple channels: Phone: 151 (24/7 hotline), Website: www.accessbank.az, Head Office: 3 Tbilisi Avenue, Yasamal District, Baku, Azerbaijan. You can also visit any of the 39 branches (14 in Baku and 25 across Azerbaijan regions)."
+  },
+  {
+    "id": "branches_network",
+    "category": "Branches",
+    "title": "Branch Network",
+    "content": "AccessBank operates 39 branches across Azerbaijan: 14 branches in Baku and 25 branches in regions including Ganja, Sumgayit, Mingachevir, Lankaran, Sheki, Nakhchivan, and other major cities. Find the nearest branch at www.accessbank.az/branches."
+  },
+  {
+    "id": "digital_myaccess_app",
+    "category": "Digital Banking",
+    "title": "myAccess Mobile Banking App",
+    "content": "The official AccessBank mobile banking app is called myAccess. It is available for free on the Google Play Store and Apple App Store. With myAccess you can: check account balances, make transfers (intra-bank and inter-bank), pay utility bills, pay for mobile operators, manage your cards (block/unblock, set limits), apply for loans online, view transaction history, and change card PINs. The app is available 24/7."
+  },
+  {
+    "id": "digital_internet_banking",
+    "category": "Digital Banking",
+    "title": "Internet Banking",
+    "content": "AccessBank offers internet banking through its website at www.accessbank.az. Customers can log in using their registered credentials to manage accounts, transfer money, and pay bills. OTP (One-Time Password) is sent to your registered phone number for security verification during login and sensitive transactions."
+  },
+  {
+    "id": "digital_login_issues",
+    "category": "Digital Banking",
+    "title": "Mobile App Login and Access Issues",
+    "content": "If you cannot log in to the myAccess app or internet banking: 1) Make sure your username and password are correct. 2) If you forgot your password, use the 'Forgot Password' option in the app. 3) If you are not receiving OTP, check that your registered phone number is correct and has network coverage. 4) If your account is locked after multiple failed attempts, call 151 for assistance. 5) Ensure you have the latest version of myAccess installed. Contact Digital Banking support if the issue persists."
+  },
+  {
+    "id": "digital_otp_issues",
+    "category": "Digital Banking",
+    "title": "OTP and Verification Issues",
+    "content": "If you are not receiving OTP codes: 1) Check that your registered mobile number is active. 2) Ensure you have mobile network coverage. 3) OTP expires after 3 minutes, request a new one if it has expired. 4) Do NOT share OTP codes with anyone — AccessBank will never ask for your OTP. 5) Call 151 if you continue to have OTP issues. Note: Your OTP, PIN, password, and CVV are confidential — never share them."
+  },
+  {
+    "id": "cards_mycard_white",
+    "category": "Cards",
+    "title": "myCard White — Debit Card",
+    "content": "myCard White is AccessBank's standard debit card offering up to 20% cashback in 3 selected categories of your choice. Features include: free ATM withdrawals up to 2,000 AZN per month, free card-to-card transfers, 24/7 card management via myAccess app, SMS notifications, and 3D Secure for online payments. Card order fee: 15 AZN. Categories can be changed monthly."
+  },
+  {
+    "id": "cards_mycard_black",
+    "category": "Cards",
+    "title": "myCard Black — Premium Debit Card",
+    "content": "myCard Black is AccessBank's premium debit card with enhanced benefits including: up to 20% cashback, airport lounge access via Lounge Key program, travel and health insurance, concierge services, and priority customer service. Higher daily transaction limits and free international transfers. Card order fee: 200 AZN."
+  },
+  {
+    "id": "cards_mycard_junior",
+    "category": "Cards",
+    "title": "myCard Junior — Youth Card",
+    "content": "myCard Junior is designed for young customers (under 18 years old). Parents can set spending limits and monitor transactions through the myAccess app. Offers cashback on purchases. Parental control features available. Apply at any AccessBank branch or online."
+  },
+  {
+    "id": "cards_ok_credit",
+    "category": "Cards",
+    "title": "OK Card — 0% Interest Credit Card",
+    "content": "The OK Card is AccessBank's 0% interest credit card. Key features: No interest if debt repaid within the grace period (up to 30 days). If debt not repaid, commission of 5 AZN per 200 AZN spent is applied monthly. Cash withdrawals and transfers incur a 2% commission. Cashback up to 5-20% in select categories. Minimum monthly salary requirement: 400 AZN. Apply online or at any branch."
+  },
+  {
+    "id": "cards_lost_stolen",
+    "category": "Cards",
+    "title": "Lost or Stolen Card",
+    "content": "If your card is lost or stolen: 1) Immediately call 151 to block your card (available 24/7). 2) You can also block your card instantly through the myAccess mobile app. 3) Report the loss and request a new card. 4) A replacement card will be issued — fee may apply depending on card type. 5) Monitor your account for unauthorized transactions and report immediately."
+  },
+  {
+    "id": "cards_blocked",
+    "category": "Cards",
+    "title": "Blocked Card",
+    "content": "A card may be blocked for several reasons: multiple incorrect PIN entries, suspected fraudulent activity, or customer request. To unblock: 1) Call 151. 2) Visit any branch with your ID. 3) Use the myAccess app to temporarily block/unblock (for app-initiated blocks). AccessBank may block cards automatically if unusual activity is detected for your security."
+  },
+  {
+    "id": "cards_pin_reset",
+    "category": "Cards",
+    "title": "PIN Change and Reset",
+    "content": "To change your card PIN: 1) Use any AccessBank ATM — select 'PIN Change' option. 2) Use the myAccess mobile app — go to card settings. PIN change is free of charge. If you forgot your PIN, visit any branch with your ID. Never share your PIN with anyone, including bank staff."
+  },
+  {
+    "id": "transfers_domestic",
+    "category": "Transfers & Payments",
+    "title": "Domestic Bank Transfers",
+    "content": "AccessBank supports transfers to all Azerbaijani banks through SWIFT/IBAN or account number. Transfer options: 1) myAccess app transfers (free for intra-bank, small fee for inter-bank). 2) Internet banking. 3) Branch transfer. Standard transfers are processed within the same banking day if submitted before 16:00. Transfers submitted after 16:00 or on weekends are processed the next banking day."
+  },
+  {
+    "id": "transfers_international",
+    "category": "Transfers & Payments",
+    "title": "International Transfers (SWIFT)",
+    "content": "AccessBank offers international SWIFT transfers to all countries. Required information: recipient full name, bank name, SWIFT code, IBAN/account number, recipient country. Fees vary by amount and destination. Processing time: 1-3 business days. Currency conversion rates apply for foreign currency transfers. Available at branches and internet banking."
+  },
+  {
+    "id": "transfers_failed",
+    "category": "Transfers & Payments",
+    "title": "Failed Transfer or Payment Issues",
+    "content": "If a transfer failed: 1) Check your account balance to confirm if money was deducted. 2) Failed transfers where money was deducted should be automatically reversed within 1-3 business days. 3) If money was deducted but transfer failed after 3 days, contact AccessBank immediately. 4) Note the transaction date, amount, and recipient information. 5) Call 151 or visit a branch. Cases are investigated and resolved within 5-7 business days."
+  },
+  {
+    "id": "transfers_bill_payment",
+    "category": "Transfers & Payments",
+    "title": "Utility and Bill Payments",
+    "content": "Pay utility bills easily through AccessBank: Electricity (Azerenergy), Water (Azersu), Gas (Azerigas), internet, and mobile operators. Available through myAccess app, internet banking, ATMs, and branches. Most payments are processed instantly. Mobile top-up available 24/7 through the myAccess app."
+  },
+  {
+    "id": "loans_consumer",
+    "category": "Loans",
+    "title": "Consumer (Cash) Loans",
+    "content": "AccessBank consumer loans: Amounts up to 50,000 AZN. Terms from 6 to 48 months. Interest rates from 9.5% to 24% annually (varies by amount, term, and customer profile). Requirements: Azerbaijani citizen, age 18-65, stable income. Apply online at www.accessbank.az, through myAccess app, or at any branch. Loan decision usually within 1-2 business days."
+  },
+  {
+    "id": "loans_business",
+    "category": "Loans",
+    "title": "Business and Micro Loans",
+    "content": "AccessBank is a leading provider of micro and SME loans in Azerbaijan. Business loan types: Unsecured micro loans, Collateralized business loans, Seasonal agricultural loans. Amounts range from small micro-loans to large business financing. Terms and rates depend on business type and size. AccessBank specializes in serving entrepreneurs and small businesses."
+  },
+  {
+    "id": "loans_lombard",
+    "category": "Loans",
+    "title": "Lombard (Gold) Loans",
+    "content": "AccessBank offers Lombard loans secured by gold jewelry. Quick approval (often same day). Competitive interest rates. Gold items are safely stored during the loan period and returned upon full repayment. Visit any branch with your gold jewelry and ID to apply."
+  },
+  {
+    "id": "loans_application_status",
+    "category": "Loans",
+    "title": "Loan Application Status",
+    "content": "To check your loan application status: 1) Log into myAccess app and go to 'Loans' section. 2) Call 151 with your application number. 3) Visit any branch. Standard consumer loan decisions are made within 1-2 business days. Business loan decisions may take 3-5 business days. If you have not received a response after this period, contact us through any channel."
+  },
+  {
+    "id": "loans_documents",
+    "category": "Loans",
+    "title": "Loan Application Documents",
+    "content": "Documents typically required for a consumer loan: 1) Valid ID (Azerbaijani passport or ID card). 2) Proof of income (salary certificate from employer, or bank statement). 3) For larger amounts: additional documents may be required. Business loans require: business registration documents, financial statements, business plan. Exact requirements vary by loan type — consult any branch or call 151."
+  },
+  {
+    "id": "loans_repayment",
+    "category": "Loans",
+    "title": "Loan Repayment",
+    "content": "Loan repayments at AccessBank: Monthly automatic deduction from your AccessBank account. Manual repayment through myAccess app, internet banking, or branch. Early repayment is possible — check for any early repayment fees. If you face difficulty making payments, contact AccessBank immediately to discuss restructuring options. Do not wait until you miss a payment."
+  },
+  {
+    "id": "security_fraud",
+    "category": "Security",
+    "title": "Fraud Prevention and Security",
+    "content": "AccessBank security guidelines: 1) Never share your PIN, CVV, OTP, or password with anyone — not even bank staff. 2) AccessBank will NEVER call you to ask for your card details, OTP, or password. 3) Be aware of phishing — only use official website www.accessbank.az. 4) If you suspect fraud, call 151 immediately. 5) Enable SMS notifications for all transactions. 6) Regularly change your internet banking password. 7) Report suspicious activity immediately."
+  },
+  {
+    "id": "security_sensitive_data",
+    "category": "Security",
+    "title": "What Information Should Stay Private",
+    "content": "CONFIDENTIAL — Never share with anyone: Full card number, PIN code, CVV/CVC code (3 digits on card back), OTP (one-time password), Internet banking password, myAccess app password. SAFE to share for support: Last 4 digits of card number, Your full name, Registered phone number, Transaction date and amount (but NOT OTP to confirm it). AccessBank support staff will NEVER ask for your full PIN, CVV, or OTP."
+  },
+  {
+    "id": "accounts_opening",
+    "category": "Accounts",
+    "title": "Opening a Bank Account",
+    "content": "To open an AccessBank account: 1) Visit any branch with your ID. 2) Apply online through www.accessbank.az. 3) For individuals: Azerbaijani passport or ID card required. 4) For foreigners: valid foreign passport required. Account types include: current accounts (AZN, USD, EUR), savings accounts, deposit accounts. Accounts can be opened in multiple currencies."
+  },
+  {
+    "id": "deposits_savings",
+    "category": "Deposits",
+    "title": "Deposit and Savings Accounts",
+    "content": "AccessBank offers various deposit products with competitive interest rates. Types: Fixed-term deposits (higher rates), Demand deposits (flexible access). Currencies: AZN, USD, EUR. Interest rates vary by term and currency — check the latest rates at www.accessbank.az or call 151. Deposits are protected under the Azerbaijan Deposit Insurance Fund."
+  },
+  {
+    "id": "currency_exchange",
+    "category": "Currency Exchange",
+    "title": "Currency Exchange Services",
+    "content": "AccessBank offers currency exchange services at all branches and through internet banking. Main currencies: AZN, USD, EUR, GBP, RUB. Exchange rates are updated throughout the day. Check current rates at www.accessbank.az or the myAccess app. ATM card transactions abroad use the current exchange rate plus a small conversion fee (approximately 1.5%)."
+  },
+  {
+    "id": "atm_locations",
+    "category": "ATM",
+    "title": "ATM Locations and Usage",
+    "content": "AccessBank has ATMs across Baku and major Azerbaijani cities. Services: cash withdrawal, balance inquiry, PIN change, mini-statement, bill payments. Free withdrawals up to a monthly limit (varies by card type). After the free limit, a small fee applies. For ATM locations, visit www.accessbank.az/atm or use the myAccess app ATM finder."
+  },
+  {
+    "id": "about_accessbank",
+    "category": "About AccessBank",
+    "title": "About AccessBank Azerbaijan",
+    "content": "AccessBank is a leading commercial bank in Azerbaijan, established in 2002. It is a pioneer and leader in micro and SME financing in the country. The bank serves hundreds of thousands of customers through 39 branches (14 in Baku, 25 in regions). Head Office: 3 Tbilisi Avenue, Yasamal District, Baku. Hotline: 151. Website: www.accessbank.az. AccessBank is committed to financial inclusion and supporting small businesses across Azerbaijan."
+  }
+]
